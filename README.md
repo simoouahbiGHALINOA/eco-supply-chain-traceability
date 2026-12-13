@@ -53,3 +53,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-supply-chain-traceability) | [README](https://github.com/simoouahbiGHALINOA/eco-supply-chain-traceability#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-supply-chain-traceability/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Supply Chain Traceability** - Python hash-linked supply-chain handoff event trail
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-supply-chain-traceability/](https://simoouahbighalinoa.github.io/eco-supply-chain-traceability/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
