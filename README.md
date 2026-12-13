@@ -55,13 +55,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🚚 📦 🧩 💡 🧰 🍯 🐬 Supply Chain Traceability
+## 🚚 Supply Chain Traceability
 
-**About:** Python hash-linked supply-chain handoff event trail
+**About 📦:** Python hash-linked supply-chain handoff 🧩 event trail | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-supply-chain-traceability/](https://simoouahbighalinoa.github.io/eco-supply-chain-traceability/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-supply-chain-traceability/](https://simoouahbighalinoa.github.io/eco-supply-chain-traceability/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍯
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐬 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
